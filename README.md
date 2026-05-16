@@ -57,17 +57,17 @@ The pipeline follows a layered architecture:
 ## Project Workflow
 
 NYC Taxi Dataset  
-↓  
+       ↓  
 Databricks Unity Catalog Volume  
-↓  
+       ↓  
 Bronze Layer (Raw Delta Data)  
-↓  
+       ↓  
 Silver Layer (Cleaned & Feature Engineered Data)  
-↓  
+       ↓  
 Gold Layer (Aggregated Analytics Data)  
-↓  
+       ↓  
 Spark SQL Queries & Visualizations  
-↓  
+       ↓  
 Machine Learning Prediction Model  
 
 ---
